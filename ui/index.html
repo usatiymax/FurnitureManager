@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="card">
+        <h3>Менеджер материалов</h3>
+        
+        <div class="form-group">
+            <label>Название ЛДСП / МДФ</label>
+            <input type="text" id="matName" placeholder="Напр: Эггер Дуб Галифакс">
+        </div>
+
+        <div class="form-group">
+            <label>Толщина листа (мм)</label>
+            <input type="number" id="matThick" step="0.1" value="16.0">
+        </div>
+
+        <div class="form-group">
+            <label>Текстура (Волокна)</label>
+            <select id="matGrain">
+                <option value="none">Без направления (однотонный)</option>
+                <option value="vertical">Вдоль (Вертикально)</option>
+                <option value="horizontal">Поперек (Горизонтально)</option>
+            </select>
+        </div>
+
+        <button id="addBtn">Добавить в базу проекта</button>
+    </div>
+
+    <div class="table-container">
+        <table id="materialsTable">
+            <thead>
+                <tr>
+                    <th>Материал</th>
+                    <th>Толщина</th>
+                    <th>Волокна</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

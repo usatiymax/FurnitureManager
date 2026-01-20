@@ -1,0 +1,73 @@
+/* Общие настройки шрифтов и фона */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 15px; 
+    background-color: #f0f0f2; 
+    color: #333;
+}
+
+/* Карточка формы ввода */
+.card { 
+    background: white; 
+    padding: 20px; 
+    border-radius: 6px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    margin-bottom: 20px;
+}
+
+h3 { margin-top: 0; font-weight: 600; color: #444; border-bottom: 2px solid #0696d7; padding-bottom: 5px; }
+
+/* Стили полей ввода */
+.form-group { margin-bottom: 15px; }
+
+label { 
+    display: block; 
+    font-size: 11px; 
+    text-transform: uppercase; 
+    color: #888; 
+    margin-bottom: 5px; 
+    font-weight: bold;
+}
+
+input, select { 
+    width: 100%; 
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+    box-sizing: border-box; 
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #0696d7;
+    outline: none;
+    box-shadow: 0 0 4px rgba(6, 150, 215, 0.3);
+}
+
+/* Кнопка */
+button { 
+    background-color: #0696d7; 
+    color: white; 
+    border: none; 
+    padding: 12px; 
+    border-radius: 4px; 
+    font-weight: 600;
+    cursor: pointer; 
+    width: 100%; 
+    transition: background 0.2s;
+}
+
+button:hover { background-color: #057fb5; }
+
+/* Таблица материалов */
+.table-container { background: white; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+
+thead { background-color: #e2e2e5; }
+
+th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #eee; }
+
+tr:last-child td { border-bottom: none; }
+
+tr:hover { background-color: #fafafa; }
